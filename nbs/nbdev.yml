@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "pyhami"
+  site-url: "https://Rahuketu86.github.io/pyhami"
+  description: ""
+  repo-branch: main
+  repo-url: "https://github.com/Rahuketu86/pyhami"
